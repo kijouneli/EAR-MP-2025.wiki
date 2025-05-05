@@ -6,3 +6,5 @@ The initial participating universities include the followings and we expect more
    - Pukyong National University, South Korea,
    - Pusan National University, South Korea, and
    - University of Tsukuba, Japan
+
+[Back to Home Page](https://github.com/kijouneli/EAR-MP-2025/wiki)
