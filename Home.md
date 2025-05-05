@@ -8,5 +8,8 @@ Welcome to Eastern Asia Regional Mini-Project Program.
 
 * [Topics](https://github.com/kijouneli/EAR-MP-2025/wiki/Topics)
 
+* [Deliverables](https://github.com/kijouneli/EAR-MP-2025/wiki/Deliverables)
+
+
 
 
