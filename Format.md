@@ -3,4 +3,4 @@
 * Meeting: via online. the kickoff meeting will be arranged at the end of May or beginning of June.
 
 
-[Back to Topics Page](https://github.com/kijouneli/EAR-MP-2025/wiki/topics)
+[Back to Topics Page](https://github.com/kijouneli/EAR-MP-2025/wiki)
