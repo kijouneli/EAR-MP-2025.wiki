@@ -10,6 +10,7 @@ In order to provide opportunity for international collaboration between graduate
    - Pukyong National University, South Korea,
    - Pusan National University, South Korea, and
    - University of Tsukuba, Japan
+* [Format](https://github.com/kijouneli/EAR-MP-2025/wiki/Format)
 
 
 
