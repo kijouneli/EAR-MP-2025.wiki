@@ -14,6 +14,8 @@ In order to provide opportunity for international collaboration between graduate
 
 * [Deliverables](https://github.com/kijouneli/EAR-MP-2025/wiki/Deliverables)
 
+* [How to submit]()
+
 
 
 
