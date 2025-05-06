@@ -16,6 +16,12 @@ In order to provide opportunity for international collaboration between graduate
 
 * [How to apply](https://github.com/kijouneli/EAR-MP-2025/wiki/Apply)
 
+## How to apply
+
+* Via application submission site [google form]
+* Deadline: May 20, 2025
+
+
 
 
 
